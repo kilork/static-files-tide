@@ -1,11 +1,11 @@
 # static-files-tide
 
-Tide endpoint integration for embedding and serving [`static-files`](https://crates.io/crates/static-files) resources.
+[Tide](https://docs.rs/tide/0.16/tide/) endpoint integration for embedding and serving [`static-files`](https://docs.rs/static-files/0.3.3/static_files/) resources.
 
 ## Features
 
 - Embeds static files in the executable with `static-files`.
-- Implements `tide::Endpoint` for direct route registration.
+- Implements [`tide::Endpoint`](https://docs.rs/tide/0.16/tide/trait.Endpoint.html) for direct route registration.
 - ETag/conditional request handling, `GET`/`HEAD`, index resolution, and SPA fallback.
 - Explicit compatibility features for `static-files` 0.2 and 0.3.
 
@@ -14,11 +14,11 @@ Tide endpoint integration for embedding and serving [`static-files`](https://cra
 ```toml
 [dependencies]
 tide = "0.16"
-static-files = "0.3.2"
+static-files = "0.3.3"
 static-files-tide = "0.16"
 
 [build-dependencies]
-static-files = "0.3.2"
+static-files = "0.3.3"
 ```
 
 Legacy `static-files` 0.2 build:
@@ -87,7 +87,7 @@ curl -i -X POST http://127.0.0.1:8080/       # 405 Method Not Allowed
 
 ## Version compatibility
 
-- Crate version tracks the `tide` line (`0.16.x` for `tide` `0.16.x`).
+- Crate version tracks the [`tide`](https://docs.rs/tide/0.16/tide/) line (`0.16.x` for [`tide`](https://docs.rs/tide/0.16/tide/) `0.16.x`).
 - Default feature: `static-files-03`; optional legacy feature: `static-files-02`.
 - New incompatible `static-files` lines are additive features; changing the default or removing one is a breaking crate version change.
 
