@@ -61,7 +61,7 @@ Registering both `/` and `/*path` serves the root entry and nested assets throug
 
 ## Runnable example
 
-The complete demo is in [`examples/demo`](https://github.com/kilork/static-files-tide/tree/main/examples/demo):
+The complete demo is in [`examples/demo`](https://github.com/static-files-rs/static-files-tide/tree/main/examples/demo):
 
 ```bash
 cd examples/demo
