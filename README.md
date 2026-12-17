@@ -14,11 +14,11 @@ Tide endpoint integration for embedding and serving [`static-files`](https://cra
 ```toml
 [dependencies]
 tide = "0.16"
-static-files = "0.3.1"
+static-files = "0.3.2"
 static-files-tide = "0.16"
 
 [build-dependencies]
-static-files = "0.3.1"
+static-files = "0.3.2"
 ```
 
 Legacy `static-files` 0.2 build:
