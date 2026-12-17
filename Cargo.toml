@@ -1,6 +1,6 @@
 [package]
 name = "static-files-tide"
-version = "0.16.4"
+version = "0.16.5"
 authors = ["Alexander Korolev <alexander.korolev.germany@gmail.com>"]
 edition = "2021"
 rust-version = "1.78"
