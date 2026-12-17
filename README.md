@@ -14,11 +14,11 @@
 ```toml
 [dependencies]
 tide = "0.16"
-static-files = "0.3.4"
+static-files = "0.3.5"
 static-files-tide = "0.16"
 
 [build-dependencies]
-static-files = "0.3.4"
+static-files = "0.3.5"
 ```
 
 Legacy `static-files` 0.2 build:
